@@ -22,6 +22,7 @@ imgDialated = cv2.dilate(imgCanny, np.ones((3,3), np.uint8), iterations=1)
 #dilation is used when the edge to too narrow
 
 imgContours, conFound = findContours(img, imgDialated, filter=None, drawCon=True)
+# harus ada gambar aslinya & gambar yg gray-scale
 
 
 img_stack = cvzone.stackImages([img, gray_img, imgDialated, imgCanny, imgContours],3 , 0.5)
