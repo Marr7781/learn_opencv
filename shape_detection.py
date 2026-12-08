@@ -15,8 +15,8 @@ imgCanny = cv2.Canny(gray_img, 50, 150)
 #? high threshold is more selective
 
 #! DILATATION
-kernel = np.ones((5, 5), dtype=np.uint8)
-imgDialated = cv2.dilate(imgCanny, kernel, iterations=1)
+
+imgDialated = cv2.dilate(imgCanny, np.ones((3,3), np.uint8), iterations=1)
 
 #? enlarge the are of the foreground
 #dilation is used when the edge to too narrow
